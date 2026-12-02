@@ -4,7 +4,7 @@
 
 <br />
 
-<sub><i>Every star above is an idea I'm keeping for later.<br />Most of them sleep in private. I'll come back to them, in sha Allah.<br />When one is ready, it falls.</i></sub>
+<i>Every star above is an idea I'm keeping for later.<br />Most of them sleep in private. I'll come back to them, in sha Allah.<br />When one is ready, it falls.</i>
 
 <br /><br />
 
@@ -22,7 +22,11 @@ Some of what's public here is finished. Some is a sketch I may never touch again
 
 **Open to freelance work, internships, or a project worth the time.**
 
-✉️ [mohamed005cheikh@gmail.com](mailto:mohamed005cheikh@gmail.com) &nbsp;·&nbsp; 💬 [WhatsApp +222 30 72 64 75](https://wa.me/22230726475)
+<br />
+
+<a href="mailto:mohamed005cheikh@gmail.com"><img src="btn-email.svg" alt="Write to me by email" width="250" /></a>&nbsp;&nbsp;<a href="https://wa.me/22230726475"><img src="btn-whatsapp.svg" alt="Message me on WhatsApp" width="250" /></a>
+
+<sub>mohamed005cheikh@gmail.com · +222 30 72 64 75</sub>
 
 <br />
 

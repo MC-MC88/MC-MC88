@@ -1,75 +1,32 @@
 <div align="center">
 
-<img src="sky-header.svg" alt="A night sky with a glowing moon, twinkling stars and shooting stars" width="100%" />
+<img src="hero.svg" alt="A Saharan night sky with eighty-eight stars, a golden crescent, shooting stars and slow dunes. Mohamed Cheikh, MC88." width="100%" />
 
 <br />
 
-<img src="about.svg" alt="Terminal. whoami: Mohamed Cheikh, MC88. I study computer science in Mauritania. In my free time I build small web tools. All of them are things I wanted to exist. So I made them. Principles: if it can run in the browser, it should. No tracking. No analytics. Free to read, share and remix, not to sell. Small and finished beats big and abandoned. Open to freelance work, internships, or a project worth the time." width="600" />
+<sub><i>Every star above is an idea I'm keeping for later.<br />Most of them sleep in private. I'll come back to them, in sha Allah.<br />When one is ready, it falls.</i></sub>
 
 <br /><br />
 
-<img src="line.svg" alt="" width="600" />
+<img src="intro.svg" alt="I study computer science in Mauritania. In my free time I build small web tools, each one something I wished already existed. A hobby, not a company. I publish when it's finished." width="640" />
 
-### 🌙 What I've built
+<br /><br />
+
+<img src="creed.svg" alt="What I keep coming back to: it runs in the browser, no tracking, free to remix, small and finished beats big and abandoned." width="640" />
+
+<br /><br />
+
+Some of what's public here is finished. Some is a sketch I may never touch again.<br />I don't dress any of it up.
 
 <br />
 
-<a href="https://mc-mc88.github.io/PIN88-MC88/"><img src="https://raw.githubusercontent.com/MC-MC88/PIN88-MC88/main/images/banner.svg" alt="Pin88" width="600" /></a>
+**Open to freelance work, internships, or a project worth the time.**
 
-**Pin88**  
-A bookmark manager that lives in your browser. Folders, search, pinning, import from Chrome and Firefox, three themes, and English, French and Arabic. Installable, works offline, no account. Everything stays on your device.
-
-[Open the app](https://mc-mc88.github.io/PIN88-MC88/) · [Source code](https://github.com/MC-MC88/PIN88-MC88)
+✉️ [mohamed005cheikh@gmail.com](mailto:mohamed005cheikh@gmail.com) &nbsp;·&nbsp; 💬 [WhatsApp +222 30 72 64 75](https://wa.me/22230726475)
 
 <br />
 
-<a href="https://mc-mc88.github.io/CLOCK-MC88/"><img src="https://raw.githubusercontent.com/MC-MC88/CLOCK-MC88/main/images/social-preview.png" alt="The Eternal Clock" width="600" /></a>
-
-**The Eternal Clock**  
-An analog clock whose light, shadows and sound follow your day. It strikes the hour like an old clock, counts the days since any date you choose, and becomes a desk clock in fullscreen.
-
-[Open the clock](https://mc-mc88.github.io/CLOCK-MC88/) · [Source code](https://github.com/MC-MC88/CLOCK-MC88)
-
-<br />
-
-<sub>More on my [repositories page](https://github.com/MC-MC88?tab=repositories).</sub>
-
-<br /><br />
-
-<img src="line.svg" alt="" width="600" />
-
-### 🛠️ Built with
-
-<img src="stack.svg" alt="HTML5, CSS3, JavaScript, Canvas, Web Audio, SVG, IndexedDB, PWA, Git" width="600" />
-
-<br /><br />
-
-<img src="line.svg" alt="" width="600" />
-
-### 📇 Scan for everything
-
-<br />
-
-<a href="https://github.com/MC-MC88?tab=repositories">
-  <img src="qr.png" alt="QR code to my repositories page" width="170" />
-</a>
-
-<sub>All repositories, in one place.</sub>
-
-<br /><br />
-
-<img src="line.svg" alt="" width="600" />
-
-### ✉️ Say hello
-
-Open to freelance work, internships, or a project worth the time.
-
-[![Email](https://img.shields.io/badge/mohamed005cheikh%40gmail.com-0a0510?style=flat-square&logo=gmail&logoColor=d8b4fe&labelColor=0a0510)](mailto:mohamed005cheikh@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/%2B222%2030%2072%2064%2075-0a0510?style=flat-square&logo=whatsapp&logoColor=d8b4fe&labelColor=0a0510)](https://wa.me/22230726475)
-
-<br /><br />
-
-<img src="sea-footer.svg" alt="A calm sea reflecting the moonlight" width="100%" />
+<img src="sigil.svg" alt="" width="100%" />
 
 <sub>© 2026 · Mohamed Cheikh · MC88</sub>
 

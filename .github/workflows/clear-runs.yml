@@ -1,0 +1,40 @@
+name: Clear Workflow Runs
+
+on:
+  workflow_dispatch:
+    inputs:
+      delete_deployments:
+        description: Also delete deployments
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+  deployments: write
+  contents: read
+
+jobs:
+  clear-runs:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      CURRENT: ${{ github.run_id }}
+    steps:
+      - name: Delete workflow runs
+        run: |
+          ids=$(gh api --paginate "repos/$REPO/actions/runs?per_page=100" --jq '.workflow_runs[].id')
+          for id in $ids; do
+            if [ "$id" != "$CURRENT" ]; then
+              gh api -X DELETE "repos/$REPO/actions/runs/$id" --silent || echo "Skipped run $id"
+            fi
+          done
+
+      - name: Delete deployments
+        if: ${{ inputs.delete_deployments }}
+        run: |
+          ids=$(gh api --paginate "repos/$REPO/deployments?per_page=100" --jq '.[].id')
+          for id in $ids; do
+            gh api -X POST "repos/$REPO/deployments/$id/statuses" -f state=inactive --silent || true
+            gh api -X DELETE "repos/$REPO/deployments/$id" --silent || echo "Skipped deployment $id"
+          done
